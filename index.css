@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #f8f7f4;
+    color: #1a1a2e;
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.6;
+  }
+
+  ::selection {
+    background-color: #e94560;
+    color: #ffffff;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #f8f7f4;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #e94560;
+    border-radius: 3px;
+  }
+}
+
+@layer components {
+  .gradient-text {
+    background: linear-gradient(135deg, #e94560, #0f3460);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .glass {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+  }
+
+  .card-shadow {
+    box-shadow: 0 1px 3px rgba(26, 26, 46, 0.04), 0 4px 14px rgba(26, 26, 46, 0.03);
+    border: 1px solid rgba(26, 26, 46, 0.04);
+  }
+
+  .card-shadow-hover {
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .card-shadow-hover:hover {
+    box-shadow: 0 4px 6px rgba(26, 26, 46, 0.04), 0 10px 24px rgba(26, 26, 46, 0.06);
+    transform: translateY(-2px);
+    border-color: rgba(26, 26, 46, 0.08);
+  }
+}
+
